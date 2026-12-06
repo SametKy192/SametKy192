@@ -2,7 +2,7 @@
 
 **OT/ICS Security Specialist @ CBERNET** · M.Sc. Computer Engineering
 
-Endüstriyel sistemlerin güvenliği ve temiz, sürdürülebilir backend mimarileri üzerine çalışıyorum.
+Yazılım geliştirme ile siber güvenliği birleştiriyorum: güvenli backend mimarileri, OT/ICS güvenliği, SOC ve sızma testi.
 
 **Yazılım**
 
