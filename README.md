@@ -6,18 +6,12 @@ Endüstriyel sistemlerin güvenliği ve temiz, sürdürülebilir backend mimaril
 
 `C#` · `.NET 8` · `JavaScript` · `React`
 
-`Siber Güvenlik` · `OT/ICS Security` · `SOC` · `Penetration Testing` · `Red Team` · `Network Security`
+`Siber Güvenlik` · `OT/ICS Security` · `SOC` · `Penetration Testing` · `Red Team` · `Network Security` · `Wazuh` · `MITRE ATT&CK` · `Metasploit`
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Samet%20Kaya-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/samet-kaya-307195229/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-sametky192.github.io-0ea5e9?style=flat-square)](https://sametky192.github.io)
 
 ---
-
-### Şu an üzerinde çalıştıklarım
-
-- 🔐 OT/ICS ağ güvenliği
-- 🧱 .NET 8 backend desenleri (CQRS, Outbox, Resilience, Multi-tenancy) → [dotnet-backend-patterns](https://github.com/SametKy192/dotnet-backend-patterns)
-- 🧪 Geliştirici odaklı API sandbox → [S-apiforg](https://github.com/SametKy192/S-apiforg)
 
 ### Sertifikalar
 
