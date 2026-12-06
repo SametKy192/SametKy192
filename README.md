@@ -19,8 +19,39 @@ Endüstriyel sistemlerin güvenliği ve temiz, sürdürülebilir backend mimaril
 
 ### Sertifikalar
 
-<!-- Sertifikalarını buraya ekle, örn: - Sertifika adı · Kurum · Yıl -->
-- _Yakında_
+**🛡️ Siber Güvenlik**
+
+| Sertifika | Kurum | Tarih |
+|---|---|---|
+| Fortinet NSE 3 Certified in Cybersecurity | Fortinet | Ara 2026 |
+| Fortinet NSE 2 Certified in Cybersecurity | Fortinet | Kas 2026 |
+| Fortinet NSE 1 Certified in Cybersecurity | Fortinet | Kas 2026 |
+| Web Application Pentesting Certificate | TryHackMe | Eki 2026 |
+| Jr Penetration Tester Certificate | TryHackMe | Eyl 2026 |
+| Certified SOC Practitioner | CyberExam | Eyl 2026 |
+| Web Red Team Analyst | CyberWarFare Labs | Eyl 2026 |
+| Certified Cybersecurity Foundations | Hackviser | Tem 2026 |
+| Certified Associate Penetration Tester | Hackviser | Eyl 2025 |
+| Cybersecurity Analyst Program Participant | Akbank | Nis 2023 |
+| DoS / DDoS Saldırıları ve Koruma | BTK Akademi | Nis 2023 |
+
+<details>
+<summary><b>💻 Yazılım ve diğer eğitimler</b></summary>
+
+| Sertifika | Kurum | Tarih |
+|---|---|---|
+| Learn C# by developing applications | Udemy | Şub 2024 |
+| C# | BTK Akademi | Ara 2023 |
+| SQL Temelleri | BTK Akademi | Eki 2023 |
+| Sıfırdan İleri Düzey Web Programlama (HTML5, CSS3, Bootstrap5, Tailwind, JS) | Techcareer.net | Eyl 2024 |
+| Giriş Seviyesi React Native 101 | Techcareer.net | Ağu 2024 |
+| Google Flutter ile Mobil Uygulama | BTK Akademi | Ağu 2024 |
+| JAVA ile Programlamaya Giriş | BTK Akademi | Haz 2023 |
+| CSS Temelleri | BTK Akademi | Nis 2023 |
+| Proje Yönetimi | BTK Akademi | Haz 2023 |
+| B1 Seviye İngilizce | BTK Akademi | Mar 2023 |
+
+</details>
 
 ---
 
