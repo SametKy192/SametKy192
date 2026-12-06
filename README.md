@@ -6,6 +6,8 @@ Endüstriyel sistemlerin güvenliği ve temiz, sürdürülebilir backend mimaril
 
 `C#` · `.NET 8` · `JavaScript` · `React`
 
+`Siber Güvenlik` · `OT/ICS Security` · `SOC` · `Penetration Testing` · `Red Team` · `Network Security`
+
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Samet%20Kaya-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/samet-kaya-307195229/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-sametky192.github.io-0ea5e9?style=flat-square)](https://sametky192.github.io)
 
