@@ -1,8 +1,20 @@
-# Merhaba, ben Samet 👋
+<div align="center">
 
-**OT/ICS Security Specialist @ CBERNET** · M.Sc. Computer Engineering
+<img src="assets/banner.svg" alt="Samet Kaya - Software & Cybersecurity Engineer" width="100%" />
 
-Yazılım geliştirme ile siber güvenliği birleştiriyorum: güvenli backend mimarileri, OT/ICS güvenliği, SOC ve sızma testi.
+</div>
+
+```console
+samet@secure-dev:~$ cat profile.conf
+
+ROLE   : OT/ICS Security Specialist @ CBERNET
+EDU    : M.Sc. Computer Engineering
+FOCUS  : Secure Backend · OT/ICS · SOC · Pentest
+STATUS : Learning, building, securing
+```
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Samet%20Kaya-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/samet-kaya-307195229/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-sametky192.github.io-0ea5e9?style=flat-square)](https://sametky192.github.io)
 
 **Yazılım**
 
@@ -30,9 +42,6 @@ Yazılım geliştirme ile siber güvenliği birleştiriyorum: güvenli backend m
 ![Cisco](https://img.shields.io/badge/Cisco%20CCNA-1BA0D7?style=flat-square&logo=cisco&logoColor=white)
 ![TryHackMe](https://img.shields.io/badge/TryHackMe-212C42?style=flat-square&logo=tryhackme&logoColor=white)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Samet%20Kaya-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/samet-kaya-307195229/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-sametky192.github.io-0ea5e9?style=flat-square)](https://sametky192.github.io)
-
 ---
 
 ### Sertifikalar
@@ -45,15 +54,15 @@ Yazılım geliştirme ile siber güvenliği birleştiriyorum: güvenli backend m
 
 | Sertifika | Kurum | Yıl |
 |---|---|---|
-| NSE 1 · 2 · 3 | Fortinet | 2026 |
-| Web App Pentesting | TryHackMe | 2026 |
-| Jr Penetration Tester | TryHackMe | 2026 |
-| SOC Practitioner | CyberExam | 2026 |
-| Web Red Team Analyst | CyberWarFare | 2026 |
-| Cybersecurity Foundations | Hackviser | 2026 |
-| Associate Pentester | Hackviser | 2025 |
-| Cybersecurity Analyst | Akbank | 2023 |
-| DoS / DDoS Koruma | BTK | 2023 |
+| NSE 1 · 2 · 3 | ![Fortinet](https://img.shields.io/badge/Fortinet-EE3124?style=flat-square&logo=fortinet&logoColor=white) | 2026 |
+| Web App Pentesting | ![TryHackMe](https://img.shields.io/badge/TryHackMe-212C42?style=flat-square&logo=tryhackme&logoColor=white) | 2026 |
+| Jr Penetration Tester | ![TryHackMe](https://img.shields.io/badge/TryHackMe-212C42?style=flat-square&logo=tryhackme&logoColor=white) | 2026 |
+| SOC Practitioner | ![CyberExam](https://img.shields.io/badge/CyberExam-0ea5e9?style=flat-square) | 2026 |
+| Web Red Team Analyst | ![CyberWarFare](https://img.shields.io/badge/CyberWarFare-B91C1C?style=flat-square) | 2026 |
+| Cybersecurity Foundations | ![Hackviser](https://img.shields.io/badge/Hackviser-166534?style=flat-square) | 2026 |
+| Associate Pentester | ![Hackviser](https://img.shields.io/badge/Hackviser-166534?style=flat-square) | 2025 |
+| Cybersecurity Analyst | ![Akbank](https://img.shields.io/badge/Akbank-DC2626?style=flat-square) | 2023 |
+| DoS / DDoS Koruma | ![BTK](https://img.shields.io/badge/BTK-1E3A8A?style=flat-square) | 2023 |
 
 </td>
 <td valign="top" width="50%">
@@ -62,20 +71,34 @@ Yazılım geliştirme ile siber güvenliği birleştiriyorum: güvenli backend m
 
 | Sertifika | Kurum | Yıl |
 |---|---|---|
-| Learn C# | Udemy | 2024 |
-| Web Programlama | Techcareer | 2024 |
-| React Native 101 | Techcareer | 2024 |
-| Flutter Mobil Uygulama | BTK | 2024 |
-| C# | BTK | 2023 |
-| SQL Temelleri | BTK | 2023 |
-| Java'ya Giriş | BTK | 2023 |
-| CSS Temelleri | BTK | 2023 |
-| Proje Yönetimi | BTK | 2023 |
-| B1 İngilizce | BTK | 2023 |
+| Learn C# | ![Udemy](https://img.shields.io/badge/Udemy-A435F0?style=flat-square&logo=udemy&logoColor=white) | 2024 |
+| Web Programlama | ![Techcareer](https://img.shields.io/badge/Techcareer-16A34A?style=flat-square) | 2024 |
+| React Native 101 | ![Techcareer](https://img.shields.io/badge/Techcareer-16A34A?style=flat-square) | 2024 |
+| Flutter Mobil Uygulama | ![BTK](https://img.shields.io/badge/BTK-1E3A8A?style=flat-square) | 2024 |
+| C# | ![BTK](https://img.shields.io/badge/BTK-1E3A8A?style=flat-square) | 2023 |
+| SQL Temelleri | ![BTK](https://img.shields.io/badge/BTK-1E3A8A?style=flat-square) | 2023 |
+| Java'ya Giriş | ![BTK](https://img.shields.io/badge/BTK-1E3A8A?style=flat-square) | 2023 |
+| CSS Temelleri | ![BTK](https://img.shields.io/badge/BTK-1E3A8A?style=flat-square) | 2023 |
+| Proje Yönetimi | ![BTK](https://img.shields.io/badge/BTK-1E3A8A?style=flat-square) | 2023 |
+| B1 İngilizce | ![BTK](https://img.shields.io/badge/BTK-1E3A8A?style=flat-square) | 2023 |
 
 </td>
 </tr>
 </table>
+
+---
+
+### Katkı Yılanı 🐍
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SametKy192/SametKy192/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SametKy192/SametKy192/output/github-snake.svg" />
+  <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/SametKy192/SametKy192/output/github-snake-dark.svg" />
+</picture>
+
+</div>
 
 ---
 

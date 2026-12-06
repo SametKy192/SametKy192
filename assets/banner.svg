@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240" role="img" aria-label="Samet Kaya - Software and Cybersecurity Engineer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1117"/>
+      <stop offset="0.55" stop-color="#0b2a3d"/>
+      <stop offset="1" stop-color="#0e7490"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset="1" stop-color="#38bdf8"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#22d3ee" stroke-opacity="0.07" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="240" rx="14" fill="url(#bg)"/>
+  <rect width="1200" height="240" rx="14" fill="url(#grid)"/>
+
+  <!-- shield motif -->
+  <g transform="translate(1010 40)" opacity="0.9">
+    <path d="M80 0 L160 28 V96 C160 142 124 176 80 196 C36 176 0 142 0 96 V28 Z" fill="none" stroke="url(#accent)" stroke-width="3"/>
+    <path d="M80 22 L138 42 V94 C138 128 112 154 80 170 C48 154 22 128 22 94 V42 Z" fill="#22d3ee" fill-opacity="0.08" stroke="#22d3ee" stroke-opacity="0.35" stroke-width="1.5"/>
+    <text x="80" y="112" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="38" font-weight="700" fill="#22d3ee">&lt;/&gt;</text>
+  </g>
+
+  <!-- terminal prompt -->
+  <text x="60" y="62" font-family="Consolas, 'Courier New', monospace" font-size="18" fill="#22d3ee" fill-opacity="0.85">samet@secure-dev:~$ whoami</text>
+
+  <text x="60" y="130" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="68" font-weight="800" fill="#ffffff">Samet Kaya</text>
+
+  <rect x="62" y="146" width="150" height="4" rx="2" fill="url(#accent)"/>
+
+  <text x="60" y="188" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="26" font-weight="500" fill="#e2e8f0">Software &amp; Cybersecurity Engineer</text>
+  <text x="60" y="216" font-family="Consolas, 'Courier New', monospace" font-size="17" fill="#94a3b8">OT/ICS  ·  SOC  ·  Pentest  ·  Secure Backend</text>
+
+  <!-- blinking cursor -->
+  <rect x="346" y="46" width="11" height="20" fill="#22d3ee">
+    <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.5;0.5;1" dur="1.1s" repeatCount="indefinite"/>
+  </rect>
+</svg>
